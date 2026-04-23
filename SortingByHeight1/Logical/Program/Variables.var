@@ -1,0 +1,24 @@
+VAR
+	OPC_conveyorEntry : BOOL;
+	OPC_conveyorLeft : BOOL;
+	OPC_conveyorLoad : BOOL;
+	OPC_conveyorRight : BOOL;
+	OPC_sensorRight : BOOL;
+	OPC_sensorLeft : BOOL;
+	OPC_sensorLoad : REAL;
+	OPC_sensorLoaded : BOOL;
+	OPC_transLeft : BOOL;
+	OPC_transRight : BOOL;
+	STEP : Steps_enum;
+	RightTriger_trig : R_TRIG;
+	LeftTriger_trig : R_TRIG;
+	BoxHeight : REAL;
+	HeightCaptured : BOOL;
+	OPC_btnEnergency : BOOL;
+	OPC_btnStart : BOOL;
+	OPC_btnStop : BOOL;
+	OPC_btnReset : BOOL;
+	OPC_loadedCounter : REAL;
+	OPC_sensorRightExit : BOOL;
+	OPC_sensorLeftExit : BOOL;
+END_VAR

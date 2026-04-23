@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="content_main_binding" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Bindings>
+
+
+
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:OperatingMode" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ToggleButton1" attribute="value" />
+</Binding>
+
+
+		
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Action" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ToggleButton2" attribute="value" />
+</Binding>
+
+
+
+		<Binding mode="twoWay">
+			<Source xsi:type="opcUa" refId="::Program1:InputManualMode" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericInput1" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:OperatingMode" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="NumericInput1" attribute="visible" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[0]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList54" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[4]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList51" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[3]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList50" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[2]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList49" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[1]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList48" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[5]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList52" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[6]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList53" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[7]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList47" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[8]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList46" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[9]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList81" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[10]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList75" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[11]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList76" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[12]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList77" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[13]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList78" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[14]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList79" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[15]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList80" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[16]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList74" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[17]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList73" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[18]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList117" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[19]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList111" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[20]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList112" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[21]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList113" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[22]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList114" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[23]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList115" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[24]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList116" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[25]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList110" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[26]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList109" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[27]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList99" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[28]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList93" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[29]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList94" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[30]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList95" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[31]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList96" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[32]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList97" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[33]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList98" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[34]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList92" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[35]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList91" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[36]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList90" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[37]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList84" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[38]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList85" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[39]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList86" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[40]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList87" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[41]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList88" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[42]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList89" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[43]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList83" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[44]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList82" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[45]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList108" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[46]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList102" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[47]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList103" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[48]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList104" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[49]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList105" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[50]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList106" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[51]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList107" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[52]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList101" attribute="selectedIndex" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:Positions[53]" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="ImageList100" attribute="selectedIndex" />
+</Binding>
+
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:OPC_btnStop" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="MomentaryPushButton2" attribute="value" />
+</Binding>
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:OPC_btnStart" attribute="value" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="MomentaryPushButton1" attribute="value" />
+</Binding>
+
+<Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::Program1:vis_SelectedPosition" attribute="node" />
+<Target xsi:type="brease" contentRefId="content_main" widgetRefId="BasicSlider1" attribute="node" />
+</Binding>
+</Bindings>
+</BindingsSet>

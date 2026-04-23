@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_main" height="840" width="1380" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="20" left="20" width="1000" height="800" zIndex="0">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList46" top="559" left="9" width="100" zIndex="0" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList47" top="559" left="119" width="100" zIndex="1" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList48" top="559" left="779" width="100" zIndex="2" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList49" top="559" left="669" width="100" zIndex="3" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList50" top="559" left="559" width="100" zIndex="4" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList51" top="559" left="449" width="100" zIndex="5" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList52" top="559" left="339" width="100" zIndex="6" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList53" top="559" left="229" width="100" zIndex="7" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList54" top="559" left="889" width="100" zIndex="8" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label1" top="564" left="899" zIndex="9" text="1" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label2" top="564" left="789" zIndex="10" text="2" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label3" top="564" left="679" zIndex="11" text="3" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label4" top="564" left="239" zIndex="12" text="7" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label5" top="564" left="349" zIndex="13" text="6" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label6" top="564" left="459" zIndex="14" text="5" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label7" top="564" left="569" zIndex="15" text="4" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label8" top="564" left="19" zIndex="16" text="9" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label9" top="564" left="129" zIndex="17" text="8" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList73" top="449" left="9" width="100" zIndex="18" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList74" top="449" left="119" width="100" zIndex="19" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList75" top="449" left="779" width="100" zIndex="20" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList76" top="449" left="669" width="100" zIndex="21" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList77" top="449" left="559" width="100" zIndex="22" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList78" top="449" left="449" width="100" zIndex="23" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList79" top="449" left="339" width="100" zIndex="24" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList80" top="449" left="229" width="100" zIndex="25" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList81" top="449" left="889" width="100" zIndex="26" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label28" top="454" left="899" zIndex="27" text="10" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label29" top="454" left="789" zIndex="28" text="11" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label30" top="454" left="679" zIndex="29" text="12" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label31" top="454" left="239" zIndex="30" text="16" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label32" top="454" left="349" zIndex="31" text="15" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label33" top="454" left="459" zIndex="32" text="14" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label34" top="454" left="569" zIndex="33" text="13" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label35" top="454" left="19" zIndex="34" text="18" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label36" top="454" left="129" zIndex="35" text="17" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList82" top="119" left="9" width="100" zIndex="36" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList83" top="119" left="119" width="100" zIndex="37" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList84" top="119" left="779" width="100" zIndex="38" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList85" top="119" left="669" width="100" zIndex="39" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList86" top="119" left="559" width="100" zIndex="40" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList87" top="119" left="449" width="100" zIndex="41" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList88" top="119" left="339" width="100" zIndex="42" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList89" top="119" left="229" width="100" zIndex="43" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList90" top="119" left="889" width="100" zIndex="44" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label37" top="124" left="899" zIndex="45" text="37" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label38" top="124" left="789" zIndex="46" text="38" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label39" top="124" left="679" zIndex="47" text="39" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label40" top="124" left="239" zIndex="48" text="43" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label41" top="124" left="349" zIndex="49" text="42" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label42" top="124" left="459" zIndex="50" text="41" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label43" top="124" left="569" zIndex="51" text="40" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label44" top="124" left="19" zIndex="52" text="45" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label45" top="124" left="129" zIndex="53" text="44" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList100" top="9" left="9" width="100" zIndex="54" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList101" top="9" left="119" width="100" zIndex="55" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList102" top="9" left="779" width="100" zIndex="56" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList103" top="9" left="669" width="100" zIndex="57" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList104" top="9" left="559" width="100" zIndex="58" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList105" top="9" left="449" width="100" zIndex="59" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList106" top="9" left="339" width="100" zIndex="60" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList107" top="9" left="229" width="100" zIndex="61" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList108" top="9" left="889" width="100" zIndex="62" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label19" top="14" left="899" zIndex="63" text="46" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label20" top="14" left="789" zIndex="64" text="47" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label21" top="14" left="679" zIndex="65" text="48" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label22" top="14" left="239" zIndex="66" text="52" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label23" top="14" left="349" zIndex="67" text="51" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label24" top="14" left="459" zIndex="68" text="50" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label25" top="14" left="569" zIndex="69" text="49" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label26" top="14" left="19" zIndex="70" text="54" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label27" top="14" left="129" zIndex="71" text="53" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList91" top="229" left="9" width="100" zIndex="72" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList92" top="229" left="119" width="100" zIndex="73" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList93" top="229" left="779" width="100" zIndex="74" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList94" top="229" left="669" width="100" zIndex="75" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList95" top="229" left="559" width="100" zIndex="76" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList96" top="229" left="449" width="100" zIndex="77" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList97" top="229" left="339" width="100" zIndex="78" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList98" top="229" left="229" width="100" zIndex="79" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList99" top="229" left="889" width="100" zIndex="80" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label46" top="234" left="899" zIndex="81" text="28" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label47" top="234" left="789" zIndex="82" text="29" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label48" top="234" left="679" zIndex="83" text="30" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label49" top="234" left="239" zIndex="84" text="34" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label50" top="234" left="349" zIndex="85" text="33" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label51" top="234" left="459" zIndex="86" text="32" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label52" top="234" left="569" zIndex="87" text="31" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label53" top="234" left="19" zIndex="88" text="36" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label54" top="234" left="129" zIndex="89" text="35" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList109" top="339" left="9" width="100" zIndex="90" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList110" top="339" left="119" width="100" zIndex="91" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList111" top="339" left="779" width="100" zIndex="92" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList112" top="339" left="669" width="100" zIndex="93" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList113" top="339" left="559" width="100" zIndex="94" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList114" top="339" left="449" width="100" zIndex="95" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList115" top="339" left="339" width="100" zIndex="96" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList116" top="339" left="229" width="100" zIndex="97" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList117" top="339" left="889" width="100" zIndex="98" imageList="['drawingEmpty.svg', 'drawing.svg']" imagePrefix="Media/" borderStyle="inset" borderWidth="1px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label55" top="344" left="899" zIndex="99" text="19" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label56" top="344" left="789" zIndex="100" text="20" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label57" top="344" left="679" zIndex="101" text="21" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label58" top="344" left="239" zIndex="102" text="25" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label59" top="344" left="349" zIndex="103" text="24" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label60" top="344" left="459" zIndex="104" text="23" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label61" top="344" left="569" zIndex="105" text="22" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label62" top="344" left="19" zIndex="106" text="27" textAlign="center" fontSize="36px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label63" top="344" left="129" zIndex="107" text="26" textAlign="center" fontSize="36px" />
+      </Widgets>
+    </Widget>
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="670" left="1145" width="120" zIndex="1" text="AUTO/MANUAL" backColor="rgba(255, 224, 192, 1)" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="610" left="1110" width="120" zIndex="2" text="LOAD/UNLOAD" backColor="rgba(255, 224, 192, 1)" />
+    <Widget xsi:type="widgets.brease.NumericInput" id="NumericInput1" top="290" left="1080" width="260" zIndex="3" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="MomentaryPushButton1" top="340" left="1080" width="120" zIndex="4" text="START" cornerRadius="5px" backColor="rgba(128, 255, 128, 1)" rotation="0deg" />
+    <Widget xsi:type="widgets.brease.MomentaryPushButton" id="MomentaryPushButton2" top="340" left="1220" width="120" zIndex="5" text="STOP" cornerRadius="5px" backColor="rgba(255, 128, 128, 1)" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider1" top="135" left="1080" width="175" height="20" zIndex="6" ellipsis="true" smallChange="255" />
+    <Widget xsi:type="widgets.brease.BasicSlider" id="BasicSlider2" top="220" left="1080" width="175" height="20" zIndex="7" ellipsis="true" smallChange="255" />
+    <Widget xsi:type="widgets.brease.Label" id="Label11" top="110" left="1215" zIndex="8" text="UNLOAD" />
+    <Widget xsi:type="widgets.brease.Label" id="Label13" top="195" left="1215" zIndex="9" text="MANUAL" borderStyle="none" />
+    <Widget xsi:type="widgets.brease.Label" id="Label14" top="195" left="1065" zIndex="10" text="AUTO" borderStyle="none" />
+    <Widget xsi:type="widgets.brease.Label" id="Label15" top="110" left="1065" zIndex="11" text="LOAD" borderStyle="none" />
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch1" top="465" left="1110" width="220" zIndex="12" text="ToggleSwitch1" cornerRadius="20px" />
+  </Widgets>
+</Content>

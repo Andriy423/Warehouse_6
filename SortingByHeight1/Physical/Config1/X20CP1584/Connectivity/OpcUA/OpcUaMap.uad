@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<OpcUaSource FileVersion="8" ArVersion="B4.92">
+  <Aliases>
+    <ACLAliases />
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <DefaultView>
+    <Module Name="&lt;Default&gt;">
+      <Task Name="Program1">
+        <Variable Name="OPC_btnEnergency" />
+        <Variable Name="OPC_btnReset" />
+        <Variable Name="OPC_btnStart" />
+        <Variable Name="OPC_btnStop" />
+        <Variable Name="OPC_conveyorEntry" />
+        <Variable Name="OPC_conveyorExit" />
+        <Variable Name="OPC_conveyorLoad" />
+        <Variable Name="OPC_conveyorUnload" />
+        <Variable Name="OPC_forksLeft" />
+        <Variable Name="OPC_forksRight" />
+        <Variable Name="OPC_movingX" />
+        <Variable Name="OPC_sensorEntry" />
+        <Variable Name="OPC_sensorExit" />
+        <Variable Name="OPC_sensorLoad" />
+        <Variable Name="OPC_sensorUnload" />
+        <Variable Name="OPC_movingZ" />
+        <Variable Name="OPC_forksAtLeft" />
+        <Variable Name="OPC_forksAtMiddle" />
+        <Variable Name="OPC_forksAtRight" />
+        <Variable Name="OPC_lift" />
+        <Variable Name="OPC_targetPosition" />
+        <Variable Name="Positions" EnableArrayElements="True" />
+        <Variable Name="Test" />
+        <Variable Name="OperatingMode" />
+        <Variable Name="OutputActionButton" />
+        <Variable Name="OutputOperationButton" />
+        <Variable Name="Action" />
+        <Variable Name="InputManualMode" />
+        <Variable Name="vis_SelectedPosition" />
+      </Task>
+    </Module>
+  </DefaultView>
+</OpcUaSource>

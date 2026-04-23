@@ -1,0 +1,545 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="content_main_eventbinding" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <EventBinding id="content_main.ImageList54.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList54" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList48.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList48" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="2" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList49.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList49" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="3" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList50.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList50" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="4" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList51.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList51" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="5" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList52.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList52" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="6" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList53.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList53" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="7" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList47.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList47" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="8" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList46.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList46" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="9" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList81.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList81" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="10" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList75.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList75" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="11" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList76.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList76" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="12" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList77.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList77" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="13" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList78.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList78" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="14" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList79.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList79" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="15" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList80.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList80" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="16" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList74.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList74" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="17" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList73.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList73" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="18" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList117.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList117" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="19" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList111.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList111" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="20" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList112.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList112" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="21" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList113.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList113" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="22" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList114.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList114" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="23" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList115.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList115" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="24" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList116.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList116" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="25" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList110.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList110" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="26" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList109.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList109" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="27" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList99.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList99" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="28" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList93.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList93" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="29" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList94.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList94" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="30" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList95.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList95" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="31" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList96.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList96" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="32" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList97.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList97" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="33" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList98.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList98" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="34" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList92.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList92" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="35" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList91.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList91" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="36" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList90.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList90" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="37" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList84.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList84" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="38" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList85.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList85" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="39" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList86.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList86" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="40" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList87.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList87" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="41" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList88.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList88" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="42" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList89.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList89" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="43" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList83.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList83" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="44" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList82.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList82" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="45" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList108.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList108" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="46" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList102.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList102" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="47" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList103.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList103" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="48" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList104.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList104" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="49" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList105.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList105" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="50" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList106.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList106" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="51" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList107.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList107" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="52" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList101.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList101" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="53" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    <EventBinding id="content_main.ImageList100.Click">
+      <Source xsi:type="widgets.brease.ImageList.Event" contentRefId="content_main" widgetRefId="ImageList100" event="Click" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="opcUa.NodeAction" refId="::Program1:InputManualMode">
+            <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="54" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+  </Bindings>
+</EventBindingSet>

@@ -1,0 +1,11 @@
+VAR
+	OPC_conveyorEntry : BOOL;
+	OPC_conveyorLeft : BOOL;
+	OPC_conveyorLoad : BOOL;
+	OPC_conveyorRight : BOOL;
+	OPC_counter : BOOL;
+	OPC_sensorLeft : BOOL;
+	OPC_sensorRight : BOOL;
+	OPC_transLeft : BOOL;
+	OPC_transRight : BOOL;
+END_VAR
